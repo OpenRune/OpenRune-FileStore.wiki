@@ -4,3 +4,4 @@
   -  Coming Soon
 - **Tasks**
   -  [Pack Sprites](https://github.com/OpenRune/OpenRune-FileStore/wiki/Pack-Sprites)
+  -  [Pack Textures](https://github.com/OpenRune/OpenRune-FileStore/wiki/Textures)
