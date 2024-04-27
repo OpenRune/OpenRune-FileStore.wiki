@@ -1,6 +1,4 @@
-# Table of Contents
-
-### Documentation
+# Documentation
 
 - **Setup**
   -  Coming Soon
