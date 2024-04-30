@@ -1,4 +1,4 @@
-## Pack Itens
+## Pack Items
 This task is responsible for packing item definitions into an OSRS game cache.
 # 
 
