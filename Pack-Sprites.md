@@ -6,7 +6,7 @@ sprites are correctly encoded and stored in the game's cache system.
 #### Usage
 
 
-**Parameters:**
+**Sprite Manifest Configuration Properties:**
 - `spritesDirectory`: A `File` object pointing to the directory that contains the sprite images you want to pack.
 
 - `spriteManifest`: A `File` object pointing to a TOML file that serves as the manifest. This file is optional and provides metadata about the sprites to assist in the packing process.
