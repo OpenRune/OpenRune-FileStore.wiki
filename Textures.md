@@ -11,7 +11,7 @@ This task is responsible for packing texture definitions into an OSRS game cache
   PackTextures(File("")),
 ```
 
-**Values:**
+**Texture Configuration Properties:**
 - `id`: The Unique identifier for the configuration. 
 - `isTransparent`: Indicates if the sprite should be treated as having transparency. Default is false.
 - `fileIds`: A mutable list of file identifiers. Default is an empty list. You need to input at least 1 value for this if not inherited
